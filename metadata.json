@@ -1,0 +1,6 @@
+{
+  "name": "BioVerse – Interactive Human Body Simulator",
+  "description": "Explore the Human Body. Discover the Future of Medicine. An interactive Engineering Biology simulator for human organ systems, diseases, biomedical devices, and artificial organs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
